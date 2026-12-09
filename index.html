@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#F3F5FA" />
+  <title>Kredza — Personal Loan up to ₹10 Lakhs | Loan Agent &amp; Offers</title>
+  <meta name="description" content="Apply for a Personal Loan up to ₹10,00,000 on Kredza. Quick mobile inquiry, multiple NBFC tie-ups, and Dedicated Loan Agent for ₹999." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 1. Minimal Sticky App-Style Header -->
+  <header class="top-bar" id="siteHeader">
+    <div class="shell bar-inner">
+      <a href="#top" class="brand-link" aria-label="Kredza Home">
+        <img src="assets/kredza-logo.png" alt="Kredza" class="brand-logo" />
+      </a>
+      <span class="secure-badge">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        100% Secure
+      </span>
+    </div>
+  </header>
+
+  <!-- MAIN CLEAN APP-FEEL LANDING PAGE -->
+  <main id="landingView" class="main-wrap">
+    <div class="shell" id="top">
+      <!-- 2. Hero & 4-Step Personal Loan Application -->
+      <section class="mini-hero">
+        <div class="mini-hero-text">
+          <span class="pill-tag">Personal Loan • Up to ₹10 Lakhs</span>
+          <h1>Make Your Loan Search <span>Simpler.</span></h1>
+          <p>Review suitable NBFC options &amp; get 1-on-1 loan agent support.</p>
+        </div>
+        <img src="assets/3d-loan-hero.jpg" alt="Kredza 3D Smart Loan Wallet" class="mini-hero-3d" />
+      </section>
+
+      <!-- Focused App-Style 4-Step Application Card -->
+      <section class="app-card" id="loan-application" aria-label="Personal Loan Application">
+        <div class="card-progress">
+          <div class="progress-meta">
+            <span id="stepTitleMini">Mobile &amp; Amount</span>
+            <strong id="stepCounterLabel">1 / 4</strong>
+          </div>
+          <div class="progress-bars" role="progressbar" aria-valuemin="1" aria-valuemax="4" aria-valuenow="1" id="stepperProgressBar">
+            <button type="button" class="p-bar active" data-step-nav="1" aria-label="Step 1"></button>
+            <button type="button" class="p-bar" data-step-nav="2" aria-label="Step 2"></button>
+            <button type="button" class="p-bar" data-step-nav="3" aria-label="Step 3"></button>
+            <button type="button" class="p-bar" data-step-nav="4" aria-label="Step 4"></button>
+          </div>
+        </div>
+
+        <!-- STEP 1: Mobile Number & Loan Amount -->
+        <form class="step-view active" id="step1Form" novalidate>
+          <div class="amount-display-block">
+            <span class="eyebrow">I WANT TO BORROW</span>
+            <div class="big-rupee" id="loanAmountDisplay">₹2,00,000</div>
+            <span class="emi-sub" id="step1EmiPreview">Est. EMI ₹9,414/mo • 24 months</span>
+
+            <input
+              type="range"
+              id="loanAmountRange"
+              name="loanAmount"
+              min="25000"
+              max="1000000"
+              step="5000"
+              value="200000"
+              class="app-slider"
+              aria-label="Loan Amount"
+            />
+
+            <div class="preset-row" role="group" aria-label="Quick amounts">
+              <button type="button" class="amt-chip" data-amount="50000">₹50K</button>
+              <button type="button" class="amt-chip" data-amount="100000">₹1L</button>
+              <button type="button" class="amt-chip active" data-amount="200000">₹2L</button>
+              <button type="button" class="amt-chip" data-amount="500000">₹5L</button>
+              <button type="button" class="amt-chip" data-amount="1000000">₹10L</button>
+            </div>
+          </div>
+
+          <div class="field-wrap">
+            <label for="mobileInput" class="field-lbl">Mobile Number</label>
+            <div class="phone-row" id="mobileWrap">
+              <span class="prefix">+91</span>
+              <input
+                type="tel"
+                id="mobileInput"
+                name="mobile"
+                inputmode="numeric"
+                autocomplete="tel-national"
+                maxlength="10"
+                placeholder="Enter 10-digit number"
+                required
+              />
+              <span class="ok-dot" id="mobileValidIcon" hidden aria-hidden="true">✓</span>
+            </div>
+            <p class="err-msg" id="mobileError" aria-live="polite"></p>
+          </div>
+
+          <button type="submit" class="btn-main btn-full">
+            Continue
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+          <p class="affiliate-note">Loan facility facilitated via partner RBI-registered NBFCs.</p>
+        </form>
+
+        <!-- STEP 2: Full Inquiry Form -->
+        <form class="step-view" id="step2Form" novalidate>
+          <div class="view-title">
+            <h2>Your Details</h2>
+            <p>Quick KYC &amp; loan preferences.</p>
+          </div>
+
+          <div class="field-wrap">
+            <label for="fullNameInput" class="field-lbl">Full Name (as per PAN)</label>
+            <input type="text" id="fullNameInput" name="fullName" autocomplete="name" placeholder="e.g. Rahul Patel" required />
+            <p class="err-msg" id="fullNameError" aria-live="polite"></p>
+          </div>
+
+          <div class="field-wrap">
+            <label for="emailInput" class="field-lbl">Email Address</label>
+            <input type="email" id="emailInput" name="email" inputmode="email" autocomplete="email" placeholder="rahul@gmail.com" required />
+            <p class="err-msg" id="emailError" aria-live="polite"></p>
+          </div>
+
+          <div class="field-wrap">
+            <label for="addressInput" class="field-lbl">Current Address</label>
+            <textarea id="addressInput" name="address" rows="2" autocomplete="street-address" placeholder="House/Flat No., Area, City, State" required></textarea>
+            <p class="err-msg" id="addressError" aria-live="polite"></p>
+          </div>
+
+          <div class="split-2">
+            <div class="field-wrap">
+              <label for="pincodeInput" class="field-lbl">Pincode</label>
+              <div class="input-rel">
+                <input type="tel" id="pincodeInput" name="pincode" inputmode="numeric" maxlength="6" autocomplete="postal-code" placeholder="380015" required />
+                <span class="ok-dot" id="pincodeValidIcon" hidden aria-hidden="true">✓</span>
+              </div>
+              <p class="err-msg" id="pincodeError" aria-live="polite"></p>
+            </div>
+
+            <div class="field-wrap">
+              <label for="panInput" class="field-lbl">PAN Number</label>
+              <div class="input-rel">
+                <input type="text" id="panInput" name="pan" maxlength="10" placeholder="ABCDE1234F" autocapitalize="characters" class="mono" required />
+                <span class="ok-dot" id="panValidIcon" hidden aria-hidden="true">✓</span>
+              </div>
+              <p class="err-msg" id="panError" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="field-wrap">
+            <label class="field-lbl">Tenure</label>
+            <input type="hidden" id="tenureInput" value="24" />
+            <div class="tenure-chips" role="group" aria-label="Tenure">
+              <button type="button" class="t-chip" data-tenure="6">6m</button>
+              <button type="button" class="t-chip" data-tenure="12">12m</button>
+              <button type="button" class="t-chip active" data-tenure="24">24m</button>
+              <button type="button" class="t-chip" data-tenure="36">36m</button>
+              <button type="button" class="t-chip" data-tenure="48">48m</button>
+              <button type="button" class="t-chip" data-tenure="60">60m</button>
+            </div>
+            <p class="err-msg" id="tenureError" aria-live="polite"></p>
+          </div>
+
+          <div class="field-wrap">
+            <label for="purposeSelect" class="field-lbl">Purpose of Loan</label>
+            <div class="select-wrap">
+              <select id="purposeSelect" name="purpose" required>
+                <option value="">Select purpose of loan</option>
+                <option value="Medical Emergency">Medical Emergency</option>
+                <option value="Wedding / Family Function">Wedding / Family Function</option>
+                <option value="Home Renovation">Home Renovation</option>
+                <option value="Business Expansion">Business Expansion</option>
+                <option value="Debt Consolidation">Debt Consolidation</option>
+                <option value="Education">Education / Upskilling</option>
+                <option value="Travel">Travel / Vacation</option>
+                <option value="Personal Need">Personal Need</option>
+              </select>
+            </div>
+            <p class="err-msg" id="purposeError" aria-live="polite"></p>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn-back" data-back="1">Back</button>
+            <button type="submit" class="btn-main btn-flex">Review Details →</button>
+          </div>
+        </form>
+
+        <!-- STEP 3: Verify Details & Submit -->
+        <div class="step-view" id="step3Panel">
+          <div class="view-title">
+            <h2>Verify Details</h2>
+            <p>Check your details before submitting.</p>
+          </div>
+
+          <div class="review-list">
+            <div class="r-row">
+              <span>Loan Amount</span>
+              <div><strong class="indigo-txt" id="vAmount">—</strong> <button type="button" class="edit-mini" data-jump="1">Edit</button></div>
+            </div>
+            <div class="r-row">
+              <span>Mobile</span>
+              <strong id="vMobile">—</strong>
+            </div>
+            <div class="r-row">
+              <span>Tenure &amp; Purpose</span>
+              <div><strong><span id="vTenure">—</span> • <span id="vPurpose">—</span></strong> <button type="button" class="edit-mini" data-jump="2">Edit</button></div>
+            </div>
+            <div class="r-row">
+              <span>Full Name</span>
+              <strong id="vName">—</strong>
+            </div>
+            <div class="r-row">
+              <span>PAN Number</span>
+              <strong class="mono" id="vPan">—</strong>
+            </div>
+            <div class="r-row">
+              <span>Pincode</span>
+              <strong id="vPincode">—</strong>
+            </div>
+            <div class="r-row r-col">
+              <span>Email</span>
+              <strong id="vEmail">—</strong>
+            </div>
+            <div class="r-row r-col">
+              <span>Address</span>
+              <strong id="vAddress">—</strong>
+            </div>
+          </div>
+
+          <label class="consent-row">
+            <input type="checkbox" id="consentCheckbox" checked />
+            <span>I confirm the above details are accurate and authorize Kredza to process my loan inquiry via Call, SMS &amp; WhatsApp.</span>
+          </label>
+          <p class="err-msg" id="consentError" aria-live="polite"></p>
+
+          <div class="btn-row">
+            <button type="button" class="btn-back" data-back="2">Edit</button>
+            <button type="button" class="btn-main btn-flex" id="submitVerifyBtn">
+              <span class="btn-text">Submit &amp; View Offer</span>
+              <span class="btn-spinner" hidden></span>
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 4: Offer + ₹999 Dedicated Loan Agent -->
+        <div class="step-view" id="step4Panel">
+          <div class="offer-badge-top">✓ Pre-Qualified Offer Ready</div>
+          <h2 class="offer-hi">Hi <span id="offerUserName">Applicant</span>, your offer is ready</h2>
+
+          <div class="offer-box">
+            <div class="offer-amt-row">
+              <span>Eligible Loan</span>
+              <strong id="offerAmount">₹2,00,000</strong>
+            </div>
+            <div class="offer-sub-grid">
+              <div><span>Est. EMI</span><strong id="offerEmi">₹9,414/mo</strong></div>
+              <div><span>Tenure</span><strong id="offerTenure">24 Months</strong></div>
+              <div><span>Rate</span><strong>11.99% p.a.</strong></div>
+            </div>
+          </div>
+
+          <div class="agent-box">
+            <div class="agent-head">
+              <img src="assets/3d-agent-concierge.jpg" alt="Kredza Dedicated Loan Agent" class="agent-3d" />
+              <div class="agent-titles">
+                <span class="vip-pill">PRIORITY AGENT</span>
+                <h3>Get Dedicated Loan Agent</h3>
+              </div>
+              <div class="agent-price">
+                <small>₹1,999</small>
+                <strong>₹999</strong>
+              </div>
+            </div>
+
+            <ul class="agent-points">
+              <li>✓ 15-min expert callback</li>
+              <li>✓ Lowest rate match across multiple NBFCs</li>
+              <li>✓ Complete KYC &amp; fast disbursal support</li>
+            </ul>
+
+            <button type="button" class="btn-lime btn-full" id="goToPaymentBtn">
+              Get Loan Agent — ₹999 →
+            </button>
+          </div>
+
+          <button type="button" class="link-back" data-back="3">← Back to verify</button>
+        </div>
+      </section>
+
+      <!-- Sample Multiple NBFC Tie-Up Cards (from ref Hero Right) -->
+      <section class="section-block" aria-label="Multiple NBFC Tie-Ups">
+        <div class="sec-title-row">
+          <h2>Multiple NBFC Tie-Ups</h2>
+          <span class="sec-pill">Sample Offers</span>
+        </div>
+        <div class="h-scroll-row auto-slider" id="nbfcCarousel">
+          <div class="nbfc-sample-card">
+            <div class="nbfc-top"><strong>WeRize</strong><span>11% p.a.</span></div>
+            <div class="nbfc-amt">₹3,50,000</div>
+            <div class="nbfc-meta">Tenure: 72 Mo • Partner NBFC</div>
+          </div>
+          <div class="nbfc-sample-card">
+            <div class="nbfc-top"><strong>Faircent</strong><span>10% p.a.</span></div>
+            <div class="nbfc-amt">₹5,50,000</div>
+            <div class="nbfc-meta">Tenure: 72 Mo • Partner NBFC</div>
+          </div>
+          <div class="nbfc-sample-card">
+            <div class="nbfc-top"><strong>Chola</strong><span>11.5% p.a.</span></div>
+            <div class="nbfc-amt">₹4,49,000</div>
+            <div class="nbfc-meta">Tenure: 72 Mo • Partner NBFC</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Quick & Swift Steps! -->
+      <section class="section-block" id="how-it-works">
+        <div class="sec-head-compact">
+          <h2>Quick &amp; Swift Steps!</h2>
+          <p>Enabling you to complete your loan journey with pace and ease.</p>
+        </div>
+        <div class="swift-card">
+          <div class="swift-row">
+            <span class="swift-num">1</span>
+            <div>
+              <strong>Easy Registration</strong>
+              <p>Share your mobile number, amount, and basic inquiry details.</p>
+            </div>
+          </div>
+          <div class="swift-row">
+            <span class="swift-num">2</span>
+            <div>
+              <strong>Eligibility Check</strong>
+              <p>Verify details and preview your personalized pre-qualified offer.</p>
+            </div>
+          </div>
+          <div class="swift-row">
+            <span class="swift-num">3</span>
+            <div>
+              <strong>Book Dedicated Agent</strong>
+              <p>Unlock 1-on-1 loan consultation &amp; file support for ₹999.</p>
+            </div>
+          </div>
+          <div class="swift-row">
+            <span class="swift-num">4</span>
+            <div>
+              <strong>Fast Lender Processing</strong>
+              <p>Get matched to suitable NBFCs for quick loan disbursal.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Metrics / Statistics Strip -->
+      <section class="stats-banner" aria-label="Platform Statistics">
+        <div class="stat-cell">
+          <strong>10.5k+</strong>
+          <span>Customers Served</span>
+        </div>
+        <div class="stat-cell">
+          <strong>10+</strong>
+          <span>Affiliate NBFCs</span>
+        </div>
+        <div class="stat-cell">
+          <strong>50+</strong>
+          <span>Loan Experts</span>
+        </div>
+        <div class="stat-cell">
+          <strong>100%</strong>
+          <span>Digital Process</span>
+        </div>
+      </section>
+
+      <!-- 5. Our Happy Customers (Swipeable Carousel) -->
+      <section class="section-block" id="reviews">
+        <div class="sec-head-compact">
+          <h2>Our Happy Customers</h2>
+          <p>Real experiences from borrowers across India.</p>
+        </div>
+        <div class="h-scroll-row auto-slider" id="reviewsCarousel">
+          <article class="review-pill-card">
+            <div class="rev-head"><span class="rev-av">KT</span><div><strong>Kanishka Tiwari</strong><small>★★★★★ 4.5</small></div></div>
+            <p>“I was surprised with the service quickness! Guided loan support made everything effortless.”</p>
+          </article>
+          <article class="review-pill-card">
+            <div class="rev-head"><span class="rev-av">KS</span><div><strong>Kaushik Shah</strong><small>★★★★★ 4.5</small></div></div>
+            <p>“Impressed with the loan consultation service! They truly guide you to the right NBFC option.”</p>
+          </article>
+          <article class="review-pill-card">
+            <div class="rev-head"><span class="rev-av">SD</span><div><strong>Shrijita Deb</strong><small>★★★★★ 4.5</small></div></div>
+            <p>“Just extraordinary… so fast to verify details and connect with a dedicated advisor.”</p>
+          </article>
+          <article class="review-pill-card">
+            <div class="rev-head"><span class="rev-av">MS</span><div><strong>Mukesh Sharma</strong><small>★★★★★ 4.5</small></div></div>
+            <p>“Well done Kredza team, your guidance really makes a big difference. Superb support!”</p>
+          </article>
+          <article class="review-pill-card">
+            <div class="rev-head"><span class="rev-av">NK</span><div><strong>Naina Kumari</strong><small>★★★★★ 4.5</small></div></div>
+            <p>“Quick. Professional. Humble – that’s how I define this team. Thanks for the smooth process.”</p>
+          </article>
+          <article class="review-pill-card">
+            <div class="rev-head"><span class="rev-av">SS</span><div><strong>Shirish Shah</strong><small>★★★★★ 4.5</small></div></div>
+            <p>“Beyond my expectations. Very easy to get effective loan consultation from my phone.”</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 6. EMI Calculator Promo Banner + Expandable Calculator -->
+      <section class="emi-banner-card" id="emi-banner">
+        <div class="emi-banner-top">
+          <div>
+            <h2>Our EMI calculator makes it easier</h2>
+            <p>Plan your loan's monthly EMI, interest &amp; tenure in seconds.</p>
+          </div>
+          <button type="button" class="btn-lime btn-compact" id="toggleEmiCalcBtn">Calculate Your EMI</button>
+        </div>
+
+        <div class="inline-calc" id="inlineEmiCalc" hidden>
+          <div class="calc-sliders">
+            <div class="c-row">
+              <div><span>Amount</span><strong id="cAmtVal">₹3,00,000</strong></div>
+              <input type="range" id="cAmtRange" min="25000" max="1000000" step="5000" value="300000" class="app-slider" />
+            </div>
+            <div class="c-row">
+              <div><span>Tenure</span><strong id="cTenVal">24 Months</strong></div>
+              <input type="range" id="cTenRange" min="6" max="60" step="6" value="24" class="app-slider" />
+            </div>
+            <div class="c-row">
+              <div><span>Interest Rate</span><strong id="cRateVal">11.99% p.a.</strong></div>
+              <input type="range" id="cRateRange" min="10.5" max="22" step="0.25" value="11.99" class="app-slider" />
+            </div>
+          </div>
+          <div class="calc-out">
+            <span>Est. Monthly EMI</span>
+            <strong id="cMonthlyEmi">₹14,121</strong>
+          </div>
+          <button type="button" class="btn-main btn-full btn-sm-h" id="useCalcAmtBtn">Apply with this Amount ↑</button>
+        </div>
+      </section>
+
+      <!-- 7. Lending Partners / NBFC Strip -->
+      <section class="section-block" id="partners">
+        <div class="sec-head-compact">
+          <h2>Going Strong With Stronger Recommendations!</h2>
+          <p>Guidance towards personalized partner NBFC offers.</p>
+        </div>
+        <div class="partners-grid">
+          <div class="partner-pill">WeRize</div>
+          <div class="partner-pill">Faircent</div>
+          <div class="partner-pill">Finnable</div>
+          <div class="partner-pill">Urbanmoney</div>
+          <div class="partner-pill">Cholamandalam</div>
+        </div>
+      </section>
+
+      <!-- 8. Consultation Callout Banner -->
+      <section class="consult-banner">
+        <img src="assets/3d-agent-concierge.jpg" alt="Kredza Loan Consultation" class="consult-3d" />
+        <div class="consult-copy">
+          <h3>Don't Let Your Credit Score Dip!</h3>
+          <p>Get accurate loan consultation from our experienced experts.</p>
+          <a href="#loan-application" class="btn-main btn-sm-h">Get Consultation Now</a>
+        </div>
+      </section>
+
+      <!-- 9. Legal Disclosures & Registered Office -->
+      <section class="disclosure-card" aria-label="Important Disclosures">
+        <details class="disc-item" open>
+          <summary>Important Note &amp; Disclaimer</summary>
+          <p><strong>Important Note:</strong> Make payments ONLY on our official Kredza checkout page and not through any third-party source.</p>
+          <p><strong>Disclaimer:</strong> Kredza is a loan consultation &amp; facilitation platform, not a direct lender or bank. All loan approvals, interest rates, fees, and disbursal are determined solely by partner RBI-registered NBFCs/lenders. The ₹999 fee covers Kredza Dedicated Loan Agent consultation &amp; priority file assistance only.</p>
+        </details>
+        <div class="contact-strip">
+          <span>Email: <a href="mailto:inquiry@kredza.com" class="mail-link">inquiry@kredza.com</a></span>
+          <span>•</span>
+          <span>100% Digital Support</span>
+        </div>
+      </section>
+
+      <!-- 10. Minimal Footer -->
+      <footer class="mini-footer">
+        <p>© 2026 Kredza Financial Services. All Rights Reserved.</p>
+      </footer>
+    </div>
+  </main>
+
+  <!-- DEDICATED PAYMENT PAGE (₹999 Checkout) -->
+  <section id="paymentView" class="pay-wrap" hidden aria-label="Kredza Payment">
+    <div class="shell">
+      <div class="pay-bar">
+        <button type="button" class="btn-back-sm" id="backToOfferBtn">← Offer</button>
+        <img src="assets/kredza-logo.png" alt="Kredza" class="brand-logo" />
+        <span class="secure-badge">SSL</span>
+      </div>
+
+      <div id="checkoutContent" class="pay-card">
+        <div class="pay-head-card">
+          <img src="assets/3d-secure-pay.jpg" alt="Secure Payment" class="pay-3d" />
+          <div class="pay-head-info">
+            <span class="eyebrow" id="payRefId">REF: KRZ-84210</span>
+            <div class="pay-amt">₹999.00</div>
+            <p>Dedicated Loan Agent • <span id="payApplicantName">Applicant</span></p>
+          </div>
+        </div>
+
+        <div class="pay-meta-strip">
+          <span>+91 <b id="payApplicantMobile">—</b></span>
+          <span id="payLoanSummary">—</span>
+        </div>
+
+        <div class="pay-methods" role="tablist">
+          <button type="button" class="pm-btn active" data-pay-tab="upi" aria-selected="true">UPI / QR</button>
+          <button type="button" class="pm-btn" data-pay-tab="card" aria-selected="false">Card</button>
+          <button type="button" class="pm-btn" data-pay-tab="netbanking" aria-selected="false">NetBanking</button>
+        </div>
+
+        <div class="pm-panel active" id="payTab-upi">
+          <div class="upi-row">
+            <button type="button" class="upi-btn active" data-upi-app="Google Pay">GPay</button>
+            <button type="button" class="upi-btn" data-upi-app="PhonePe">PhonePe</button>
+            <button type="button" class="upi-btn" data-upi-app="Paytm">Paytm</button>
+            <button type="button" class="upi-btn" data-upi-app="BHIM UPI">BHIM</button>
+          </div>
+
+          <div class="field-wrap">
+            <label for="upiIdInput" class="field-lbl">Or Enter UPI ID (Optional)</label>
+            <input type="text" id="upiIdInput" placeholder="e.g. 9876543210@okaxis" />
+            <p class="err-msg" id="upiError" aria-live="polite"></p>
+          </div>
+
+          <div class="qr-card">
+            <svg width="64" height="64" viewBox="0 0 88 88" fill="none" aria-hidden="true">
+              <rect width="88" height="88" rx="8" fill="#FFFFFF"/>
+              <rect x="8" y="8" width="24" height="24" rx="3" stroke="#0D1B2A" stroke-width="5"/>
+              <rect x="16" y="16" width="8" height="8" fill="#4E44FF"/>
+              <rect x="56" y="8" width="24" height="24" rx="3" stroke="#0D1B2A" stroke-width="5"/>
+              <rect x="64" y="16" width="8" height="8" fill="#4E44FF"/>
+              <rect x="8" y="56" width="24" height="24" rx="3" stroke="#0D1B2A" stroke-width="5"/>
+              <rect x="16" y="64" width="8" height="8" fill="#4E44FF"/>
+              <rect x="40" y="10" width="8" height="8" fill="#0D1B2A"/>
+              <rect x="40" y="24" width="8" height="14" fill="#0D1B2A"/>
+              <rect x="10" y="40" width="14" height="8" fill="#0D1B2A"/>
+              <rect x="30" y="40" width="10" height="8" fill="#4E44FF"/>
+              <rect x="48" y="40" width="16" height="8" fill="#0D1B2A"/>
+              <rect x="70" y="40" width="10" height="8" fill="#0D1B2A"/>
+              <rect x="40" y="56" width="8" height="12" fill="#0D1B2A"/>
+              <rect x="56" y="56" width="10" height="10" fill="#4E44FF"/>
+              <rect x="70" y="64" width="10" height="16" fill="#0D1B2A"/>
+              <rect x="40" y="74" width="22" height="6" fill="#0D1B2A"/>
+            </svg>
+            <div>
+              <strong>Scan &amp; Pay ₹999</strong>
+              <span>Instant UPI verification • Incl. 18% GST</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="pm-panel" id="payTab-card">
+          <div class="field-wrap">
+            <div class="lbl-row">
+              <label for="cardNumInput" class="field-lbl">Card Number</label>
+              <span class="card-pill" id="cardBrandBadge" hidden>VISA</span>
+            </div>
+            <input type="tel" id="cardNumInput" inputmode="numeric" maxlength="19" placeholder="1234 5678 9012 3456" class="mono" />
+            <p class="err-msg" id="cardNumError" aria-live="polite"></p>
+          </div>
+          <div class="split-2">
+            <div class="field-wrap">
+              <label for="cardExpiryInput" class="field-lbl">Expiry (MM/YY)</label>
+              <input type="tel" id="cardExpiryInput" inputmode="numeric" maxlength="5" placeholder="08/29" />
+              <p class="err-msg" id="cardExpiryError" aria-live="polite"></p>
+            </div>
+            <div class="field-wrap">
+              <label for="cardCvvInput" class="field-lbl">CVV</label>
+              <input type="password" id="cardCvvInput" inputmode="numeric" maxlength="4" placeholder="•••" />
+              <p class="err-msg" id="cardCvvError" aria-live="polite"></p>
+            </div>
+          </div>
+          <div class="field-wrap">
+            <label for="cardNameInput" class="field-lbl">Name on Card</label>
+            <input type="text" id="cardNameInput" placeholder="As printed on card" />
+          </div>
+        </div>
+
+        <div class="pm-panel" id="payTab-netbanking">
+          <div class="bank-row">
+            <button type="button" class="bank-btn active" data-bank="HDFC Bank">HDFC</button>
+            <button type="button" class="bank-btn" data-bank="SBI">SBI</button>
+            <button type="button" class="bank-btn" data-bank="ICICI Bank">ICICI</button>
+            <button type="button" class="bank-btn" data-bank="Axis Bank">Axis</button>
+            <button type="button" class="bank-btn" data-bank="Kotak Mahindra">Kotak</button>
+            <button type="button" class="bank-btn" data-bank="Bank of Baroda">BOB</button>
+          </div>
+        </div>
+
+        <button type="button" class="btn-main btn-full" id="payNowBtn">
+          <span class="btn-text">Pay ₹999.00 Securely</span>
+          <span class="btn-spinner" hidden></span>
+        </button>
+      </div>
+
+      <div class="pay-card succ-card" id="paymentSuccessCard" hidden>
+        <img src="assets/3d-agent-concierge.jpg" alt="Assigned Advisor" class="succ-3d" />
+        <span class="succ-tag">Payment Successful • ₹999.00</span>
+        <h2>Loan Advisor Assigned!</h2>
+        <p class="succ-sub">Thank you, <strong id="succName">Applicant</strong>. Expect a call within <strong>15 minutes</strong>.</p>
+
+        <div class="advisor-strip">
+          <div class="av">AV</div>
+          <div>
+            <strong>Aarav Verma — Senior Loan Advisor</strong>
+            <span>Kredza Priority Desk • #KZ-AG-409</span>
+          </div>
+        </div>
+
+        <div class="succ-grid">
+          <div><span>Transaction ID</span><strong id="succTxnId">TXN-KRZ-982341</strong></div>
+          <div><span>Ref ID</span><strong id="succRefId">KRZ-84210</strong></div>
+          <div><span>Loan Amount</span><strong id="succLoanAmt">₹2,00,000</strong></div>
+          <div><span>Paid Via</span><strong id="succPayMethod">UPI</strong></div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn-main btn-flex" id="downloadReceiptBtn">Download Receipt</button>
+          <button type="button" class="btn-back" id="newApplicationBtn">Done</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

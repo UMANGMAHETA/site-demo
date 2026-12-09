@@ -125,11 +125,19 @@ button, input, textarea { font: inherit; }
 }
 
 .mini-hero {
+  background: linear-gradient(135deg, #FFFFFF 0%, #F0F1FF 68%, #F6FFE3 100%);
+  border: 1px solid var(--line);
+  border-radius: var(--r-xl);
+  padding: 16px;
+  margin-bottom: 14px;
+  box-shadow: 0 12px 30px -16px rgba(78, 68, 255, 0.18);
+}
+
+.mini-hero-main {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 6px 4px 16px;
 }
 
 .mini-hero-text {
@@ -142,14 +150,15 @@ button, input, textarea { font: inherit; }
   font-size: 11px;
   font-weight: 700;
   color: var(--indigo);
-  background: var(--indigo-tint);
+  background: var(--white);
+  border: 1px solid #DFDEFF;
   padding: 4px 10px;
   border-radius: 999px;
   margin-bottom: 8px;
 }
 
 .mini-hero h1 {
-  font-size: clamp(1.45rem, 5.4vw, 1.85rem);
+  font-size: clamp(1.38rem, 5.2vw, 1.8rem);
   font-weight: 800;
   line-height: 1.12;
   margin-bottom: 4px;
@@ -158,18 +167,38 @@ button, input, textarea { font: inherit; }
 .mini-hero h1 span { color: var(--indigo); }
 
 .mini-hero p {
-  font-size: 13.5px;
+  font-size: 13px;
   color: var(--ink-2);
 }
 
 .mini-hero-3d {
-  width: 88px;
-  height: 88px;
-  border-radius: 22px;
+  width: 92px;
+  height: 92px;
+  border-radius: 20px;
   object-fit: cover;
   flex-shrink: 0;
-  box-shadow: 0 12px 28px -10px rgba(78, 68, 255, 0.25);
+  box-shadow: 0 12px 26px -10px rgba(78, 68, 255, 0.25);
 }
+
+.hero-micro-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin-top: 12px;
+  padding-top: 11px;
+  border-top: 1px solid rgba(13, 27, 42, 0.07);
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.hero-micro-strip span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.hero-micro-strip svg { color: var(--indigo); }
 
 /* ---------------- Focused App Card ---------------- */
 .app-card,
@@ -773,23 +802,57 @@ textarea.invalid,
 .h-scroll-row::-webkit-scrollbar { display: none; }
 
 .nbfc-sample-card {
-  flex: 0 0 186px;
+  flex: 0 0 202px;
   scroll-snap-align: start;
   background: var(--white);
   border: 1px solid var(--line);
+  border-top: 3px solid var(--indigo);
   border-radius: var(--r-md);
   padding: 13px 14px;
+  box-shadow: 0 8px 20px -14px rgba(13, 27, 42, 0.14);
 }
+
+.nbfc-sample-card.accent-emerald { border-top-color: var(--success); }
+.nbfc-sample-card.accent-amber { border-top-color: #D97706; }
 
 .nbfc-top {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 6px;
+  gap: 6px;
+  margin-bottom: 8px;
   font-size: 12.5px;
 }
 
-.nbfc-top span {
+.nbfc-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nbfc-logo,
+.p-dot {
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
+  font-style: normal;
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.l-indigo { background: #4E44FF; }
+.l-emerald { background: #059669; }
+.l-amber { background: #D97706; }
+.l-sky { background: #0284C7; }
+.l-violet { background: #7C3AED; }
+
+.rate-chip {
   font-weight: 700;
   color: var(--success);
   background: var(--success-tint);
@@ -800,16 +863,21 @@ textarea.invalid,
 
 .nbfc-amt {
   font-family: var(--font-display);
-  font-size: 1.2rem;
+  font-size: 1.25rem;
   font-weight: 800;
   color: var(--ink);
   font-variant-numeric: tabular-nums;
-  margin-bottom: 2px;
+  margin-bottom: 6px;
 }
 
-.nbfc-meta {
+.nbfc-footer {
+  display: flex;
+  justify-content: space-between;
   font-size: 11px;
-  color: var(--ink-3);
+  font-weight: 600;
+  color: var(--ink-2);
+  padding-top: 7px;
+  border-top: 1px dashed var(--line);
 }
 
 /* Quick & Swift Steps */
@@ -817,28 +885,24 @@ textarea.invalid,
   background: var(--white);
   border: 1px solid var(--line);
   border-radius: var(--r-lg);
-  padding: 8px 16px;
+  padding: 6px 16px;
+  box-shadow: 0 10px 26px -16px rgba(13, 27, 42, 0.1);
 }
 
 .swift-row {
   display: flex;
   align-items: flex-start;
-  gap: 12px;
-  padding: 11px 0;
+  gap: 13px;
+  padding: 13px 0;
   border-bottom: 1px solid var(--line);
 }
 
 .swift-row:last-child { border-bottom: none; }
 
-.swift-num {
-  width: 26px;
-  height: 26px;
-  border-radius: 8px;
-  background: var(--indigo-tint);
-  color: var(--indigo);
-  font-family: var(--font-display);
-  font-size: 12.5px;
-  font-weight: 800;
+.swift-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -846,26 +910,48 @@ textarea.invalid,
   margin-top: 2px;
 }
 
-.swift-row strong { display: block; font-size: 13.5px; margin-bottom: 1px; }
+.ic-indigo { background: #EFF0FF; color: #4E44FF; }
+.ic-teal { background: #ECFEFF; color: #0891B2; }
+.ic-amber { background: #FEF3C7; color: #D97706; }
+.ic-emerald { background: #ECFDF5; color: #059669; }
+
+.swift-body { flex: 1; min-width: 0; }
+
+.swift-step-tag {
+  display: block;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--ink-3);
+  margin-bottom: 1px;
+}
+
+.swift-row strong { display: block; font-size: 14px; margin-bottom: 2px; }
 .swift-row p { font-size: 12.5px; color: var(--ink-2); }
 
 /* Metrics Strip */
 .stats-banner {
   margin-top: 22px;
-  background: var(--indigo);
+  background: linear-gradient(135deg, #4E44FF 0%, #3026D8 100%);
   color: var(--white);
   border-radius: var(--r-lg);
-  padding: 16px 14px;
+  padding: 18px 14px;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 12px;
+  gap: 14px;
   text-align: center;
+  box-shadow: 0 16px 32px -14px rgba(78, 68, 255, 0.5);
+}
+
+.stat-cell svg {
+  color: rgba(255, 255, 255, 0.85);
+  margin: 0 auto 5px;
 }
 
 .stat-cell strong {
   display: block;
   font-family: var(--font-display);
-  font-size: 1.25rem;
+  font-size: 1.3rem;
   font-weight: 800;
   color: var(--lime);
   line-height: 1.15;
@@ -873,32 +959,33 @@ textarea.invalid,
 
 .stat-cell span {
   font-size: 11.5px;
-  color: rgba(255, 255, 255, 0.9);
+  color: rgba(255, 255, 255, 0.92);
 }
 
 /* Happy Customers Swipe Cards */
 .review-pill-card {
-  flex: 0 0 250px;
+  flex: 0 0 258px;
   scroll-snap-align: start;
   background: var(--white);
   border: 1px solid var(--line);
   border-radius: var(--r-lg);
-  padding: 14px;
+  padding: 15px;
+  box-shadow: 0 8px 20px -14px rgba(13, 27, 42, 0.12);
 }
 
 .rev-head {
   display: flex;
   align-items: center;
   gap: 9px;
-  margin-bottom: 8px;
+  margin-bottom: 9px;
 }
 
+.rev-head > div { flex: 1; min-width: 0; }
+
 .rev-av {
-  width: 32px;
-  height: 32px;
+  width: 34px;
+  height: 34px;
   border-radius: 50%;
-  background: var(--ink);
-  color: var(--lime);
   font-family: var(--font-display);
   font-size: 11.5px;
   font-weight: 800;
@@ -908,8 +995,24 @@ textarea.invalid,
   flex-shrink: 0;
 }
 
+.av-1 { background: #EFF0FF; color: #4E44FF; }
+.av-2 { background: #ECFDF5; color: #059669; }
+.av-3 { background: #FEF3C7; color: #D97706; }
+.av-4 { background: #E0F2FE; color: #0284C7; }
+
 .rev-head strong { display: block; font-size: 13px; line-height: 1.2; }
-.rev-head small { font-size: 11px; color: #D97706; font-weight: 700; }
+.rev-head small { font-size: 11px; color: var(--ink-3); font-weight: 600; }
+
+.star-pill {
+  font-size: 11px;
+  font-weight: 800;
+  color: #B45309;
+  background: #FEF3C7;
+  padding: 3px 8px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
 .review-pill-card p { font-size: 12.5px; color: var(--ink-2); }
 
 /* EMI Calculator Promo Banner */
@@ -919,24 +1022,35 @@ textarea.invalid,
   color: var(--white);
   border-radius: var(--r-lg);
   padding: 18px;
+  box-shadow: 0 16px 34px -16px rgba(13, 27, 42, 0.45);
 }
 
 .emi-banner-top {
   display: flex;
-  flex-direction: column;
   align-items: center;
-  text-align: center;
-  gap: 12px;
+  gap: 14px;
 }
 
-.emi-banner-top h2 { color: var(--white); font-size: 1.12rem; font-weight: 800; margin-bottom: 3px; }
-.emi-banner-top p { font-size: 12.5px; color: #CBD5E1; }
+.emi-3d-img {
+  width: 82px;
+  height: 82px;
+  border-radius: 18px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.emi-banner-copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.emi-banner-copy h2 { color: var(--white); font-size: 1.08rem; font-weight: 800; margin-bottom: 3px; }
+.emi-banner-copy p { font-size: 12.5px; color: #CBD5E1; margin-bottom: 10px; }
 
 .btn-compact {
-  min-height: 42px;
-  padding: 0 18px;
-  font-size: 13.5px;
-  align-self: center;
+  min-height: 40px;
+  padding: 0 16px;
+  font-size: 13px;
 }
 
 .inline-calc {
@@ -970,24 +1084,38 @@ textarea.invalid,
   text-decoration: none;
 }
 
-/* Lending Partners Pills */
+/* Lending Partners Visual Cards */
 .partners-grid {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 8px;
+  gap: 9px;
 }
 
-.partner-pill {
+.partner-card {
   background: var(--white);
   border: 1px solid var(--line);
-  border-radius: var(--r-sm);
-  padding: 10px 15px;
+  border-radius: var(--r-md);
+  padding: 9px 12px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  box-shadow: 0 6px 16px -12px rgba(13, 27, 42, 0.14);
+}
+
+.partner-card strong {
+  display: block;
   font-family: var(--font-display);
-  font-size: 13px;
-  font-weight: 700;
+  font-size: 12.5px;
+  font-weight: 800;
   color: var(--ink);
-  text-align: center;
+  line-height: 1.2;
+}
+
+.partner-card small {
+  display: block;
+  font-size: 10.5px;
+  color: var(--ink-3);
 }
 
 /* Consultation Callout Banner */
@@ -1069,12 +1197,7 @@ textarea.invalid,
 
 @media (min-width: 480px) {
   .stats-banner { grid-template-columns: repeat(4, 1fr); }
-  .emi-banner-top {
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    text-align: left;
-  }
+  .emi-3d-img { width: 96px; height: 96px; }
 }
 
 /* ---------------- Clean Payment View ---------------- */
